@@ -5,12 +5,12 @@
 ## Docker-образ сервера (ЛР №6)
 
 ```
-ghcr.io/pivkoacho/flashcards-lab6:latest
+ghcr.io/irakirigozova000-dot/flashcards-lab6:latest
 ```
 
 ```bash
-docker pull ghcr.io/pivkoacho/flashcards-lab6:latest
-docker run --rm -p 8000:8000 ghcr.io/pivkoacho/flashcards-lab6:latest
+docker pull ghcr.io/irakirigozova000-dot/flashcards-lab6:latest
+docker run --rm -p 8000:8000 ghcr.io/irakirigozova000-dot/flashcards-lab6:latest
 ```
 
 После запуска сервера откройте сайт этого репозитория (или `npm run dev`),
