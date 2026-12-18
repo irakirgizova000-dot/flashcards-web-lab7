@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Карточки для запоминания — клиент</title>
+</head>
+<body>
+  <div id="app" class="page">
+    <header class="header">
+      <h1>Карточки для запоминания</h1>
+      <p class="subtitle">Клиент для сервера из ЛР №6</p>
+    </header>
+
+    <section class="panel">
+      <h2>Адрес сервера API</h2>
+      <div class="toolbar">
+        <input id="server-url" class="input" type="text" placeholder="localhost:8000" />
+        <button id="btn-connect" type="button" class="btn btn-pink">Подключить и сохранить</button>
+      </div>
+      <p id="server-status" class="status">Сервер не подключён</p>
+    </section>
+
+    <section id="main-ui" class="hidden">
+      <div class="toolbar">
+        <button id="btn-demo" type="button" class="btn btn-pink">Демо-колода</button>
+        <button id="btn-refresh" type="button" class="btn">Обновить</button>
+        <input id="search" class="input" type="text" placeholder="Поиск..." />
+      </div>
+
+      <section class="panel">
+        <h2>Новая колода</h2>
+        <form id="form-create">
+          <label>Название<input name="title" class="input" required /></label>
+          <label>Автор<input name="author" class="input" required /></label>
+          <label>Описание<textarea name="description" class="input" rows="2"></textarea></label>
+          <label>Карточки (вопрос | ответ)
+            <textarea name="cards" class="input" rows="4" placeholder="apple | яблоко"></textarea>
+          </label>
+          <button type="submit" class="btn btn-pink">Создать</button>
+        </form>
+      </section>
+
+      <h2>Список колод</h2>
+      <div id="list">Загрузка...</div>
+
+      <section id="study" class="panel study hidden">
+        <h2 id="study-title">Изучение</h2>
+        <div id="card-box" class="flip-card">
+          <p id="card-text">—</p>
+          <p class="hint">Нажмите, чтобы перевернуть</p>
+        </div>
+        <div class="toolbar">
+          <button id="btn-know" type="button" class="btn btn-pink">Знаю</button>
+          <button id="btn-again" type="button" class="btn">Ещё раз</button>
+          <button id="btn-next" type="button" class="btn">Дальше</button>
+          <button id="btn-close-study" type="button" class="btn">Закрыть</button>
+        </div>
+        <p id="study-progress" class="meta"></p>
+      </section>
+    </section>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

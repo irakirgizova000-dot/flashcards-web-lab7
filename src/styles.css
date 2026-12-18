@@ -1,0 +1,120 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(160deg, #fff5f8 0%, #ffe4ec 50%, #f8d7e4 100%);
+  color: #4a2c3a;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+.header { text-align: center; margin-bottom: 16px; }
+.header h1 { margin: 0; color: #b8326a; font-size: 26px; }
+.subtitle { margin: 6px 0 0; color: #9a5b73; font-size: 14px; }
+
+h2 {
+  font-size: 17px;
+  color: #a13d66;
+  border-bottom: 2px solid #f0b6cb;
+  padding-bottom: 4px;
+  margin-top: 18px;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #f5c6d6;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 14px rgba(184, 50, 106, 0.08);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.btn {
+  border: 1px solid #e8a0b8;
+  background: #fff;
+  color: #8a3a5c;
+  padding: 7px 12px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:hover { background: #ffe9f0; }
+
+.btn-pink {
+  background: #e85a8c;
+  border-color: #e85a8c;
+  color: #fff;
+}
+
+.btn-pink:hover { background: #d44878; }
+
+.btn-danger { color: #b00040; }
+
+.input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #f0b6cb;
+  border-radius: 10px;
+  background: #fff;
+  font-size: 14px;
+}
+
+#server-url, #search { flex: 1; min-width: 160px; }
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #8a3a5c;
+}
+
+label .input { margin-top: 4px; }
+
+.status { font-size: 13px; margin: 6px 0 0; }
+.status.ok { color: #2e7d4f; }
+.status.err { color: #b00040; }
+
+.hidden { display: none; }
+
+.deck {
+  background: #fff;
+  border: 1px solid #f5c6d6;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.deck h3 { margin: 0 0 4px; color: #b8326a; }
+.meta { font-size: 13px; color: #9a5b73; margin: 0 0 8px; }
+
+.flip-card {
+  min-height: 130px;
+  border: 2px dashed #e85a8c;
+  border-radius: 16px;
+  background: #fff5f8;
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  margin: 12px 0;
+  user-select: none;
+}
+
+.flip-card:hover { background: #ffe9f0; }
+
+#card-text { font-size: 22px; margin: 12px 0; color: #b8326a; }
+.hint { font-size: 12px; color: #c08098; }
